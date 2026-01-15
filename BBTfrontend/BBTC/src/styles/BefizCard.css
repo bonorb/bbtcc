@@ -1,0 +1,39 @@
+.BefizCard {
+  background-color: #e3f2fd; /* világoskék */
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  transition: transform 0.2s;
+}
+
+.BefizCard:hover {
+  transform: translateX(3px);
+}
+
+.BefizCard button {
+  font-size: 0.85rem;
+  padding: 4px 8px;
+}
+.BefizCard .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+.BefizCard .card-text {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+@media (max-width: 768px) {
+  .BefizCard {
+    padding: 15px;
+  }
+}
+@media (max-width: 480px) {
+  .BefizCard .card-title {
+    font-size: 1.1rem;
+  }
+  .BefizCard .card-text {
+    font-size: 0.9rem;
+  }
+}
